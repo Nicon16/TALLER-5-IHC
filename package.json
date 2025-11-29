@@ -1,0 +1,21 @@
+const form = document.getElementById("registerForm");
+const password = document.getElementById("password");
+const confirmPassword = document.getElementById("confirmPassword");
+const message = document.getElementById("message");
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault(); // Evita que se envíe el formulario automáticamente
+
+  // Validación de contraseñas
+  if (password.value !== confirmPassword.value) {
+    message.textContent = "❌ Las contraseñas no coinciden";
+    message.style.color = "red";
+    password.focus();
+    return; // Detiene la ejecución si no coinciden
+  }
+
+  // Si las contraseñas coinciden
+  message.textContent = "✅ Registro exitoso";
+  message.style.color = "green";
+  form.reset();
+});

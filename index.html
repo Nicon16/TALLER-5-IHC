@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taller IHC - Landing Page</title>
+    <!-- Fuentes -->
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="menu_toggle.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">Taller IHC</div>
+      <nav>
+        <!-- BOTÓN HAMBURGUESA -->
+        <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+        <ul class="Menu-Horizontal">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#acerca">Acerca</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="inicio" class="register-section">
+      <img
+        src="data:image/png;base64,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"
+        alt="Registro Imagen"
+      />
+      <div class="form-container">
+        <h1>Registro</h1>
+        <form id="registerForm">
+          <label for="name">Nombre completo</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Tu nombre"
+            required
+          />
+
+          <label for="email">Correo electrónico</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="correo@ejemplo.com"
+            required
+          />
+
+          <label for="password">Contraseña</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Contraseña"
+            required
+          />
+
+          <label for="confirmPassword">Confirmar contraseña</label>
+          <input
+            type="password"
+            id="confirmPassword"
+            name="confirmPassword"
+            placeholder="Repite la contraseña"
+            required
+          />
+
+          <button type="submit">Registrarse</button>
+          <div id="message"></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="acerca">
+      <h2>Acerca de Nosotros</h2>
+      <p>
+        Somos un taller de IHC enfocado en crear experiencias web inclusivas y
+        modernas.
+      </p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>Puedes escribirnos a contacto@tallerihc.com</p>
+    </section>
+
+    <script src="menu_toggle.js"></script>
+    <script src="registro.js"></script>
+  </body>
+</html>
